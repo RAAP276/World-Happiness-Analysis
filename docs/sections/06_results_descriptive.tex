@@ -1,0 +1,157 @@
+% ============================================================================
+%  06_results_descriptive.tex --- Descriptive statistics, distributions,
+%                                 continent aggregates, regional trends
+%
+%  CL-05: pure figures. No interpretation.
+% ============================================================================
+
+\section{Descriptive Statistics}
+\label{sec:results-descriptive}
+
+This section reports the descriptive statistics of the six core indicators across the cleaned panel of $1{,}658$ country--year observations, comprising $158$ countries over $11$ years. All six indicators are MinMax-scaled to $[0,1]$, as described in \cref{sec:methodology-normalization}. Two of the indicators have a slightly different scaling history: \texttt{Corruption} is first normalized \emph{within each year} and then pooled, so its scale reflects a within-year rank position rather than a cross-year absolute level (see \cref{sec:data-cleaning-corruption}); the other five are pooled min--max scaled directly.
+
+The section proceeds in four parts: the marginal distribution of each indicator (\cref{sec:results-descriptive-distributions}), the summary statistics of the pooled sample (\cref{sec:results-descriptive-summary}), the continent-level aggregates (\cref{sec:results-descriptive-continents}), and the year-by-year evolution of each indicator (\cref{sec:results-descriptive-trends}). No causal claim is made in this section; the cross-indicator relationships are reported in \cref{sec:results-relations}, and the country-level rankings in \cref{sec:results-rankings}.
+
+\subsection{Marginal Distributions}
+\label{sec:results-descriptive-distributions}
+
+\Cref{fig:hist-panel-1,fig:hist-panel-2} show the marginal distribution of each indicator, with a kernel density curve overlaid. Each panel mixes all $1{,}658$ observations and therefore reflects both between-country and between-year variation.
+
+\begin{figure}[h!]
+	\centering
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Happiness_hist.png}
+		\caption{Happiness}
+		\label{fig:hist-happiness}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{GDP_per_capita_hist.png}
+		\caption{GDP per capita}
+		\label{fig:hist-gdp}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Life_Expectancy_hist.png}
+		\caption{Life Expectancy}
+		\label{fig:hist-life}
+	\end{subfigure}
+	\caption{Marginal distributions (histogram plus kernel density) of Happiness, GDP per capita, and Life Expectancy. All values are MinMax-scaled to $[0,1]$ across the pooled sample.}
+	\label{fig:hist-panel-1}
+\end{figure}
+
+\begin{figure}[h!]
+	\centering
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Freedom_hist.png}
+		\caption{Freedom}
+		\label{fig:hist-freedom}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Social_Support_hist.png}
+		\caption{Social Support}
+		\label{fig:hist-ss}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Corruption_hist.png}
+		\caption{Corruption}
+		\label{fig:hist-corruption}
+	\end{subfigure}
+	\caption{Marginal distributions of Freedom, Social Support, and Corruption. Corruption is oriented so that higher values indicate less perceived corruption, relative to the country's year.}
+	\label{fig:hist-panel-2}
+\end{figure}
+
+The six panels fall into four visual groups, and the summary statistics in \cref{tab:descriptive} confirm the grouping. \textbf{Happiness} and \textbf{Social Support} are visually near-identical: both are bell-shaped with a small right-side bump, and both have their mean and median within $0.01$ of each other. \textbf{GDP per capita} and \textbf{Corruption} are both right-skewed, with a long tail toward higher values; Corruption spreads wider than GDP (standard deviation $0.215$ vs.\ $0.154$, interquartile range $0.208$ vs.\ $0.126$), and both have a mean visibly above the median (GDP: $0.163$ vs.\ $0.123$; Corruption: $0.252$ vs.\ $0.188$). \textbf{Freedom} is approximately bell-shaped, with a mean and median within $0.01$ of each other. \textbf{Life Expectancy} runs in the opposite direction: it is left-skewed, with its mass at the high end, a visible low-side tail, mean below median ($0.522$ vs.\ $0.554$), and the widest spread of the six (standard deviation $0.215$, interquartile range $0.330$).
+
+\subsection{Summary Statistics}
+\label{sec:results-descriptive-summary}
+
+\Cref{tab:descriptive} reports the mean, standard deviation, quartiles, and range of the six indicators, pooled over all $1{,}658$ observations.
+
+\input{tables/descriptive_stats.tex}
+
+The pooled means order the indicators as follows: \texttt{Social Support} ($0.615$), \texttt{Happiness} ($0.598$), \texttt{Life Expectancy} ($0.522$), \texttt{Freedom} ($0.513$), \texttt{Corruption} ($0.252$), and \texttt{GDP per capita} ($0.163$). The standard deviations sit in a narrower band, from $0.154$ (GDP) to $0.215$ (Life Expectancy), so the six indicators are distinguished primarily by their central tendency rather than by their dispersion.
+
+\texttt{GDP per capita} has the lowest mean and the lowest median of the six ($0.163$ and $0.123$): the pooled median country sits at the bottom eighth of the GDP scale. \texttt{Corruption} has a mean ($0.252$) and a median ($0.188$) both well below $0.5$: on average, countries fall on the more-corrupt side of the scale.
+
+The quartiles add shape beyond the mean. \texttt{Life Expectancy} has the widest interquartile range ($0.330$), with $25\%$ of observations below $0.360$ and $75\%$ above $0.690$. \texttt{GDP per capita} has the narrowest ($0.126$), with most observations compressed into the left tail. \texttt{Happiness} sits in between ($0.280$), with $\text{Q1} = 0.455$ and $\text{Q3} = 0.736$.
+
+\subsection{Continent-Level Aggregates}
+\label{sec:results-descriptive-continents}
+
+\Cref{tab:region-agg} reports the mean, median, standard deviation, minimum, and maximum of the six indicators for each of the four continents. \Cref{tab:region-rank} ranks the continents by mean Happiness.
+
+\input{tables/region_aggregates.tex}
+
+\input{tables/region_happiness_ranking.tex}
+
+\paragraph{Happiness.} The Americas rank first ($\text{mean} = 0.711$, $\text{median} = 0.720$), followed by Europe ($0.700$, $0.683$), Asia ($0.589$, $0.576$), and Africa ($0.419$, $0.423$). The gap between the Americas and Europe is $0.011$; both sit roughly $0.08$ above Asia and $0.28$ above Africa. Europe's standard deviation ($0.152$) is the second-highest among the four, while the Americas' ($0.120$) is the lowest. Asia has the widest dispersion ($\text{std} = 0.178$); Africa has the narrowest ($0.109$).
+
+\paragraph{GDP per capita.} Europe leads ($0.208$), followed by Asia ($0.175$), the Americas ($0.164$), and Africa ($0.100$). The gap between Europe and Africa is $0.108$.
+
+\paragraph{Life Expectancy.} Europe leads ($0.656$), followed by the Americas ($0.591$), Asia ($0.568$), and Africa ($0.282$). The gap between Europe and Africa is $0.375$: the life-expectancy gap is three to four times wider than the GDP gap and the largest cross-continental gap in the panel.
+
+\paragraph{Freedom.} The Americas lead ($0.580$), followed by Asia ($0.536$), Europe ($0.533$), and Africa ($0.433$). Asia and Europe are essentially tied.
+
+\paragraph{Social Support.} Europe leads ($0.711$), followed by the Americas ($0.680$), Asia ($0.596$), and Africa ($0.480$).
+
+\paragraph{Corruption.} Asia leads ($0.294$), followed by Europe ($0.285$), the Americas ($0.212$), and Africa ($0.199$). Corruption is oriented so that higher values mean less perceived corruption.
+
+\paragraph{Across-indicator consistency.} Africa sits in 4th place on all six indicators. Europe is first on three (GDP per capita, Life Expectancy, Social Support), second on two (Happiness, Corruption), and third on one (Freedom). The Americas are first on two (Happiness, Freedom), second on two (Life Expectancy, Social Support), and third on two (GDP per capita, Corruption). Asia is first on one (Corruption), second on two (GDP per capita, Freedom), and third on three (Happiness, Life Expectancy, Social Support).
+
+\subsection{Regional Trends over Time}
+\label{sec:results-descriptive-trends}
+
+\Cref{fig:mean-panel} shows the mean of each indicator per continent for each year of the 2013--2023 period.
+
+\begin{figure}[h!]
+	\centering
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Happiness_mean.png}
+		\caption{Happiness}
+		\label{fig:mean-happiness}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{GDP_per_capita_mean.png}
+		\caption{GDP per capita}
+		\label{fig:mean-gdp}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Life_Expectancy_mean.png}
+		\caption{Life Expectancy}
+		\label{fig:mean-life}
+	\end{subfigure}
+	
+	\vspace{0.3cm}
+	
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Freedom_mean.png}
+		\caption{Freedom}
+		\label{fig:mean-freedom}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Social_Support_mean.png}
+		\caption{Social Support}
+		\label{fig:mean-ss}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[b]{0.32\linewidth}
+		\includegraphics[width=\linewidth]{Corruption_mean.png}
+		\caption{Corruption}
+		\label{fig:mean-corruption}
+	\end{subfigure}
+	
+	\caption{Mean of each core indicator by continent, 2013--2023. In all panels, Africa is in blue, the Americas in orange, Asia in green, and Europe in red. Exact values are reported in \cref{tab:region-agg}.}
+	\label{fig:mean-panel}
+\end{figure}
+
+Two structural features are visible across the six plots. First, the level differences between continents are persistent at the extremes: Africa is the bottom continent in all six panels, separated from the rest by gaps much larger than the year-to-year variation within any continent. The ordering within the top group, however, is not fully persistent. In Happiness, the Americas and Europe swap places around 2017--2018: the Americas lead through the first half of the panel and Europe takes the lead thereafter, with the gap between them only $0.011$ in the pooled aggregate (\cref{tab:region-agg}). In Freedom, Europe overtakes Asia in 2020. In Corruption, Europe overtakes Asia in 2018. In GDP per capita, Life Expectancy, and Social Support, the top continent is stable across the panel.
+
+Second, the year-to-year variation is more heterogeneous than a single summary can capture. Life Expectancy shows the most complex pattern: a decline through 2017, a recovery through 2019, a sharp drop in 2020--2021, a partial recovery in 2022, and a further decline in 2023 to the historical minimum of the panel. Freedom follows a similar U-shape: a fall from roughly $0.80$ in 2013 to $0.35$ in 2016, a recovery through 2019, and a renewed rise through 2023. Social Support follows a parabola with two visible notches, one in 2016 and one in 2021. GDP per capita shows a flat period through 2019, a peak in 2020--2021, a sharp drop in 2022, and a further peak in 2023; the 2020--2021 and 2023 peaks coincide with the years whose GDP was reconstructed from the logged column via \texttt{np.exp} (\cref{sec:data-cleaning-harmonization}), so part of the pattern is a pipeline artefact rather than a substantive economic signal. Happiness and Corruption show the most modest year-to-year variation; the only visible cycle is in Africa's Happiness, which oscillates without a trend.
+
+The per-year trajectories describe the temporal structure of each indicator in isolation. Whether and how these indicators co-vary with Happiness is reported in \cref{sec:results-relations}.

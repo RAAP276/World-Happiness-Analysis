@@ -1,0 +1,95 @@
+% ============================================================================
+%  07_results_relations.tex --- Pearson pooled, per year, per subregion,
+%                               per continent; Spearman robustness
+%
+%  CL-05: pure figures. No interpretation.
+% ============================================================================
+
+\section{Indicator Relationships}
+\label{sec:results-relations}
+
+This section reports how the five non-Happiness indicators co-vary with Happiness, at four aggregation levels: pooled across the entire panel, per year, per subregion (for the four subregions with $n \geq 15$), and per continent. All correlations are Pearson unless stated otherwise; Spearman correlations are reported at the pooled level only, as a rank-based robustness check against the right-skewed GDP per capita distribution.
+
+\subsection{Pearson Correlations}
+\label{sec:relations-pearson}
+
+\paragraph{Pooled across the entire panel.}
+\label{sec:relations-pooled}
+\Cref{tab:correlation} reports the pooled Pearson correlation matrix of the six core indicators, computed across all $1{,}658$ observations.\footnote{Pearson's $r$ measures the strength of the \emph{linear} relationship between two variables; it ranges from $-1$ (perfect negative linear) to $+1$ (perfect positive linear), with $0$ indicating no linear relationship. Spearman's $\rho$, used in \cref{sec:relations-spearman}, is the same coefficient computed on the \emph{ranks} of the two variables rather than on their raw values; it measures the strength of the \emph{monotonic} relationship and is robust to outliers and to skewed distributions.}
+
+\input{tables/correlation.tex}
+
+Ranked by absolute magnitude, the pooled correlations with Happiness are Life Expectancy ($0.690$), Social Support ($0.625$), Freedom ($0.499$), Corruption ($0.424$), and GDP per capita ($0.376$). Two off-diagonal entries in the same table are also of interest: the correlation between GDP per capita and Life Expectancy is $0.093$, and the correlation between Freedom and Corruption is $0.370$. \Cref{fig:correlation-matrix} shows the same matrix as a heatmap.
+
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=0.7\textwidth]{correlation_matrix.png}
+	\caption{Pearson correlation heatmap of the six core indicators, pooled across 2013--2023 (MinMax-scaled).}
+	\label{fig:correlation-matrix}
+\end{figure}
+
+\paragraph{By year.}
+\label{sec:relations-by-year}
+\Cref{tab:corr-year} reports the Pearson correlation of each indicator with Happiness, computed within each year of the panel.
+
+\input{tables/correlation_by_year.tex}
+
+Across the eleven years, GDP per capita ranges from $0.737$ (2013) to $0.826$ (2017); Life Expectancy from $0.723$ (2013) to $0.791$ (2017); Freedom from $0.550$ (2018) to $0.663$ (2023); Social Support from $0.724$ (2013) to $0.835$ (2023); and Corruption from $0.397$ (2019) to $0.472$ (2023).
+
+For four of the five indicators, the per-year coefficients are systematically larger than the corresponding pooled coefficients. The magnitude of the gap varies across indicators. It is largest for GDP per capita (pooled $0.376$, per-year $0.737$--$0.826$), followed by Social Support (pooled $0.625$, per-year $0.724$--$0.835$) and Freedom (pooled $0.499$, per-year $0.550$--$0.663$); for Life Expectancy the two are close (pooled $0.690$, per-year $0.723$--$0.791$). Corruption is the exception: its pooled coefficient ($0.424$) falls inside the per-year range ($0.397$--$0.472$) rather than below it.
+
+\Cref{fig:gdp-happiness-by-year} shows the underlying scatterplots for GDP per capita and Happiness, faceted by year.
+
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=\textwidth]{GDP_vs_Happiness_by_year.png}
+	\caption{Scatterplot of GDP per capita vs Happiness, faceted by year.}
+	\label{fig:gdp-happiness-by-year}
+\end{figure}
+
+\paragraph{By subregion.}
+\label{sec:relations-by-subregion}
+\Cref{tab:corr-subregion} reports the within-subregion Pearson correlation of each indicator with Happiness, for the four subregions that satisfy the $n \geq 15$ threshold (\cref{sec:methodology-thresholds}).
+
+\input{tables/correlation_by_subregion.tex}
+
+Across the four eligible subregions, GDP per capita ranges from $0.094$ (Latin America) to $0.391$ (Central and Eastern Europe); Life Expectancy from $-0.039$ (Western Europe) to $0.526$ (Latin America); Freedom from $0.204$ (Sub-Saharan Africa) to $0.622$ (Western Europe); Social Support from $0.306$ (Latin America) to $0.498$ (Central and Eastern Europe); and Corruption from $-0.246$ (Sub-Saharan Africa) to $0.820$ (Western Europe).
+
+Two indicators cross zero across the four subregions. Life Expectancy goes from a near-zero negative coefficient in Western Europe ($-0.039$) and Central and Eastern Europe ($-0.020$) to a strong positive coefficient in Latin America ($0.526$); both negative values are within $0.04$ of zero, so the crossing is small. Corruption goes from a strong positive coefficient in Western Europe ($0.820$) to a moderate negative coefficient in Sub-Saharan Africa ($-0.246$); this is the largest sign disagreement in the table.
+
+\paragraph{By continent.}
+\label{sec:relations-by-continent}
+\Cref{tab:corr-region} reports the within-continent Pearson correlation of each indicator with Happiness.
+
+\input{tables/correlation_by_region.tex}
+
+Across the four continents, GDP per capita ranges from $0.150$ (Americas) to $0.321$ (Europe); Life Expectancy from $0.322$ (Africa) to $0.609$ (Asia); Freedom from $0.144$ (Africa) to $0.604$ (Europe); Social Support from $0.340$ (Americas) to $0.614$ (Asia); and Corruption from $-0.185$ (Africa) to $0.670$ (Europe).
+
+Only Corruption changes sign at the continent level: it is negative in Africa ($-0.185$) and positive in the other three continents (Americas $0.358$, Asia $0.508$, Europe $0.670$). Life Expectancy, Freedom, Social Support, and GDP per capita are all positive in all four continents, so the sign crossings visible at the subregion level do not survive aggregation to the continent level.
+
+\subsection{Spearman Robustness Check}
+\label{sec:relations-spearman}
+
+GDP per capita is right-skewed (\cref{fig:hist-gdp}), so Pearson coefficients involving GDP may understate its rank-based association with Happiness. \Cref{tab:spearman} reports the pooled Spearman rank correlation matrix as a robustness check.
+
+\begin{table}[h!]
+	\centering
+	\caption{Pooled Spearman rank correlations between the six core indicators.}
+	\label{tab:spearman}
+	\begin{tabular}{lrrrrr}
+		\toprule
+		Indicator & GDP per capita & Life Expectancy & Freedom & Social Support & Corruption \\
+		\midrule
+		Happiness       & 0.448 & 0.699 & 0.490 & 0.615 & 0.304 \\
+		GDP per capita  & 1.000 & 0.208 & 0.080 & 0.418 & 0.132 \\
+		Life Expectancy & 0.208 & 1.000 & 0.279 & 0.489 & 0.181 \\
+		Freedom         & 0.080 & 0.279 & 1.000 & 0.188 & 0.322 \\
+		Social Support  & 0.418 & 0.489 & 0.188 & 1.000 & 0.106 \\
+		Corruption      & 0.132 & 0.181 & 0.322 & 0.106 & 1.000 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+For three of the five indicators, the pooled Spearman coefficient is within $\pm 0.010$ of the pooled Pearson coefficient: Life Expectancy ($0.699$ vs.\ $0.690$), Freedom ($0.490$ vs.\ $0.499$), and Social Support ($0.615$ vs.\ $0.625$). For these three, the rank-based and the linear-based measures agree, and the substantive conclusions of \cref{sec:relations-pooled} do not depend on the choice between them.
+
+Two indicators diverge. GDP per capita has Spearman $0.448$ against Pearson $0.376$: the rank-based coefficient is higher, consistent with the right-skew of the GDP distribution (\cref{fig:hist-gdp}), which the Pearson coefficient partially discounts. Corruption moves in the opposite direction, with Spearman $0.304$ against Pearson $0.424$: the linear coefficient is higher than the rank-based one, indicating that the pooled Corruption--Happiness relationship is more strongly linear than monotonic, or that a small number of high-leverage country--year observations inflate the Pearson value. Both divergences are small in absolute terms ($|\Delta| \leq 0.12$). The only consequence for the relative ordering of the five indicators is that GDP per capita and Corruption swap places: Corruption ranks fourth on Pearson ($0.424$) and fifth on Spearman ($0.304$), while GDP per capita ranks fifth on Pearson ($0.376$) and fourth on Spearman ($0.448$). The top three are unchanged across the two measures.

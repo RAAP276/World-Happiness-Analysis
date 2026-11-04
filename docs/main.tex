@@ -25,6 +25,7 @@
 \fancyhead[L]{\small World Happiness Report (2013--2023)}
 \fancyhead[R]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
+\def\fps@table{H}
 
 % --- Math -------------------------------------------------------------------
 \usepackage{amsmath}
@@ -56,8 +57,18 @@
 \newcommand{\reportSubtitle}{What factors correlate with reported happiness across countries and regions?}
 \newcommand{\reportAuthor}{Rub\'en Arellano}
 \newcommand{\reportDate}{2025}
-% PLACEHOLDER: replace with the real repository URL once created.
 \newcommand{\reportRepo}{\url{https://github.com/RAAP276/World-Happiness-Analysis}}
+
+% --- Center all floats (tables and figures) by default --------------------
+\makeatletter
+\AtBeginDocument{%
+	\g@addto@macro\@floatboxreset{\centering}%
+}
+\makeatother
+\usepackage{float}
+\usepackage{adjustbox}
+\BeforeBeginEnvironment{tabular}{\begin{adjustbox}{max width=\linewidth}}
+\AfterEndEnvironment{tabular}{\end{adjustbox}}
 
 % ============================================================================
 \begin{document}
@@ -74,8 +85,8 @@
 	\input{sections/03_data_acquisition}
 	\input{sections/04_data_cleaning}
 	\input{sections/05_methodology}
-	%\input{sections/06_results_descriptive}
-	%\input{sections/07_results_relations}
+	\input{sections/06_results_descriptive}
+	\input{sections/07_results_relations}
 	%\input{sections/08_results_rankings}
 	%\input{sections/09_discussion}
 	%\input{sections/10_conclusion}
