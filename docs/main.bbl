@@ -1,0 +1,691 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{bland1995}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2c96af0dceefe6a92a4ff3c4a1f5943a}{%
+           family={Bland},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi Martin},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ce6bf42d01103efaeb232afe926b01a}{%
+           family={Altman},
+           familyi={A\bibinitperiod},
+           given={Douglas\bibnamedelima G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{fullhash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{fullhashraw}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{bibnamehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authorbibnamehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authornamehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authorfullhash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authorfullhashraw}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{BMJ}
+      \field{number}{6933}
+      \field{title}{Statistics Notes: Correlation, Regression, and Repeated Data}
+      \field{volume}{308}
+      \field{year}{1995}
+      \field{pages}{896}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1136/bmj.308.6933.896
+      \endverb
+    \endentry
+    \entry{gallup_world_poll}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=326eca15ddd479f3136716cd1578ddc4}{%
+           family={{Gallup, Inc.}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{fullhash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{fullhashraw}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{bibnamehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authorbibnamehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authornamehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authorfullhash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authorfullhashraw}{326eca15ddd479f3136716cd1578ddc4}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.gallup.com/analytics/318875/global-research.aspx}}
+      \field{note}{Accessed: 2025}
+      \field{title}{Gallup World Poll}
+      \field{year}{2024}
+    \endentry
+    \entry{helliwell2013}{report}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=95655cfb39fd5b56fb4054732b661f08}{%
+           family={Helliwell},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2609e137bc4ddd178a76f97817f4bc9}{%
+           family={Layard},
+           familyi={L\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f49fa8d4c5a359424f8d716560c7e2a4}{%
+           family={Sachs},
+           familyi={S\bibinitperiod},
+           given={Jeffrey\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Sustainable Development Solutions Network}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \strng{namehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{fullhash}{797436e4e828bac709d9675b68f14b52}
+      \strng{fullhashraw}{797436e4e828bac709d9675b68f14b52}
+      \strng{bibnamehash}{797436e4e828bac709d9675b68f14b52}
+      \strng{authorbibnamehash}{797436e4e828bac709d9675b68f14b52}
+      \strng{authornamehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{authorfullhash}{797436e4e828bac709d9675b68f14b52}
+      \strng{authorfullhashraw}{797436e4e828bac709d9675b68f14b52}
+      \field{extraname}{1}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{World Happiness Report 2013}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://worldhappiness.report/ed/2013/
+      \endverb
+      \verb{url}
+      \verb https://worldhappiness.report/ed/2013/
+      \endverb
+    \endentry
+    \entry{helliwell2023}{report}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=95655cfb39fd5b56fb4054732b661f08}{%
+           family={Helliwell},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2609e137bc4ddd178a76f97817f4bc9}{%
+           family={Layard},
+           familyi={L\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f49fa8d4c5a359424f8d716560c7e2a4}{%
+           family={Sachs},
+           familyi={S\bibinitperiod},
+           given={Jeffrey\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=897f4065921a195979e6460466d6cc0b}{%
+           family={De\bibnamedelima Neve},
+           familyi={D\bibinitperiod\bibinitdelim N\bibinitperiod},
+           given={Jan-Emmanuel},
+           giveni={J\bibinithyphendelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc0b0a5775cb6e5f7c7adf0700ac04d1}{%
+           family={Aknin},
+           familyi={A\bibinitperiod},
+           given={Lara\bibnamedelima B.},
+           giveni={L\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=322023c9768a1822b55d801bd7a986e1}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shun},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Sustainable Development Solutions Network}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \strng{namehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{fullhash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{fullhashraw}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{bibnamehash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{authorbibnamehash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{authornamehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{authorfullhash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{authorfullhashraw}{8eea6add6691a79a1f44c38d4736074a}
+      \field{extraname}{2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{World Happiness Report 2023}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://worldhappiness.report/ed/2023/
+      \endverb
+      \verb{url}
+      \verb https://worldhappiness.report/ed/2023/
+      \endverb
+    \endentry
+    \entry{kaggle_whr}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3433cb1640481b9db10963a0ce6ff013}{%
+           family={{Joebeachcapital}},
+           familyi={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{fullhash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{fullhashraw}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{bibnamehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authorbibnamehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authornamehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authorfullhash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authorfullhashraw}{3433cb1640481b9db10963a0ce6ff013}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Kaggle dataset}
+      \field{title}{World Happiness Report 2013--2023}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.kaggle.com/datasets/joebeachcapital/world-happiness-report-2013-2023
+      \endverb
+      \verb{url}
+      \verb https://www.kaggle.com/datasets/joebeachcapital/world-happiness-report-2013-2023
+      \endverb
+    \endentry
+    \entry{kagglehub}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8fec9765921cfa63cb331e42a924c27c}{%
+           family={{Kaggle}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{fullhash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{fullhashraw}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{bibnamehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authorbibnamehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authornamehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authorfullhash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authorfullhashraw}{8fec9765921cfa63cb331e42a924c27c}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://github.com/Kaggle/kagglehub}}
+      \field{title}{kagglehub: {K}aggle's {P}ython Library for Dataset Downloads}
+      \field{year}{2024}
+    \endentry
+    \entry{simpson1951}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e627c19019b0c0b0b5d9fd783d0657d0}{%
+           family={Simpson},
+           familyi={S\bibinitperiod},
+           given={Edward\bibnamedelima H.},
+           giveni={E\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{fullhash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{fullhashraw}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{bibnamehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authorbibnamehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authornamehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authorfullhash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authorfullhashraw}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Royal Statistical Society: Series B (Methodological)}
+      \field{number}{2}
+      \field{title}{The Interpretation of Interaction in Contingency Tables}
+      \field{volume}{13}
+      \field{year}{1951}
+      \field{pages}{238\bibrangedash 241}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1111/j.2517-6161.1951.tb00088.x
+      \endverb
+    \endentry
+    \entry{unescap}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f14de55321cf9d8fb6639228d63b5ba2}{%
+           family={{United Nations Economic and Social Commission for Asia and the Pacific}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{fullhash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{fullhashraw}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{bibnamehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authorbibnamehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authornamehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authorfullhash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authorfullhashraw}{f14de55321cf9d8fb6639228d63b5ba2}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.unescap.org/}}
+      \field{note}{Accessed: 2025}
+      \field{title}{Countries and Areas}
+      \field{year}{2024}
+    \endentry
+    \entry{un_m49}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8b3c53c5811927144252304f12172f67}{%
+           family={{United Nations Statistics Division}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b3c53c5811927144252304f12172f67}
+      \strng{fullhash}{8b3c53c5811927144252304f12172f67}
+      \strng{fullhashraw}{8b3c53c5811927144252304f12172f67}
+      \strng{bibnamehash}{8b3c53c5811927144252304f12172f67}
+      \strng{authorbibnamehash}{8b3c53c5811927144252304f12172f67}
+      \strng{authornamehash}{8b3c53c5811927144252304f12172f67}
+      \strng{authorfullhash}{8b3c53c5811927144252304f12172f67}
+      \strng{authorfullhashraw}{8b3c53c5811927144252304f12172f67}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://unstats.un.org/unsd/methodology/m49/}}
+      \field{note}{Accessed: 2025}
+      \field{title}{Standard Country or Area Codes for Statistical Use ({M49})}
+      \field{year}{2024}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{bland1995}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2c96af0dceefe6a92a4ff3c4a1f5943a}{%
+           family={Bland},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi Martin},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ce6bf42d01103efaeb232afe926b01a}{%
+           family={Altman},
+           familyi={A\bibinitperiod},
+           given={Douglas\bibnamedelima G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{fullhash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{fullhashraw}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{bibnamehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authorbibnamehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authornamehash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authorfullhash}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \strng{authorfullhashraw}{a668c9ec9f51eb76e521d3ca1ab683d5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{BMJ}
+      \field{number}{6933}
+      \field{title}{Statistics Notes: Correlation, Regression, and Repeated Data}
+      \field{volume}{308}
+      \field{year}{1995}
+      \field{pages}{896}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1136/bmj.308.6933.896
+      \endverb
+    \endentry
+    \entry{gallup_world_poll}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=326eca15ddd479f3136716cd1578ddc4}{%
+           family={{Gallup, Inc.}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{fullhash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{fullhashraw}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{bibnamehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authorbibnamehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authornamehash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authorfullhash}{326eca15ddd479f3136716cd1578ddc4}
+      \strng{authorfullhashraw}{326eca15ddd479f3136716cd1578ddc4}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.gallup.com/analytics/318875/global-research.aspx}}
+      \field{note}{Accessed: 2025}
+      \field{title}{Gallup World Poll}
+      \field{year}{2024}
+    \endentry
+    \entry{helliwell2013}{report}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=95655cfb39fd5b56fb4054732b661f08}{%
+           family={Helliwell},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2609e137bc4ddd178a76f97817f4bc9}{%
+           family={Layard},
+           familyi={L\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f49fa8d4c5a359424f8d716560c7e2a4}{%
+           family={Sachs},
+           familyi={S\bibinitperiod},
+           given={Jeffrey\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Sustainable Development Solutions Network}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \strng{namehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{fullhash}{797436e4e828bac709d9675b68f14b52}
+      \strng{fullhashraw}{797436e4e828bac709d9675b68f14b52}
+      \strng{bibnamehash}{797436e4e828bac709d9675b68f14b52}
+      \strng{authorbibnamehash}{797436e4e828bac709d9675b68f14b52}
+      \strng{authornamehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{authorfullhash}{797436e4e828bac709d9675b68f14b52}
+      \strng{authorfullhashraw}{797436e4e828bac709d9675b68f14b52}
+      \field{extraname}{1}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{World Happiness Report 2013}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://worldhappiness.report/ed/2013/
+      \endverb
+      \verb{url}
+      \verb https://worldhappiness.report/ed/2013/
+      \endverb
+    \endentry
+    \entry{helliwell2023}{report}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=95655cfb39fd5b56fb4054732b661f08}{%
+           family={Helliwell},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2609e137bc4ddd178a76f97817f4bc9}{%
+           family={Layard},
+           familyi={L\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f49fa8d4c5a359424f8d716560c7e2a4}{%
+           family={Sachs},
+           familyi={S\bibinitperiod},
+           given={Jeffrey\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=897f4065921a195979e6460466d6cc0b}{%
+           family={De\bibnamedelima Neve},
+           familyi={D\bibinitperiod\bibinitdelim N\bibinitperiod},
+           given={Jan-Emmanuel},
+           giveni={J\bibinithyphendelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc0b0a5775cb6e5f7c7adf0700ac04d1}{%
+           family={Aknin},
+           familyi={A\bibinitperiod},
+           given={Lara\bibnamedelima B.},
+           giveni={L\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=322023c9768a1822b55d801bd7a986e1}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shun},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Sustainable Development Solutions Network}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \strng{namehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{fullhash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{fullhashraw}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{bibnamehash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{authorbibnamehash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{authornamehash}{ea16bb7b9417906f0fdea0f0382a40a5}
+      \strng{authorfullhash}{8eea6add6691a79a1f44c38d4736074a}
+      \strng{authorfullhashraw}{8eea6add6691a79a1f44c38d4736074a}
+      \field{extraname}{2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{World Happiness Report 2023}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://worldhappiness.report/ed/2023/
+      \endverb
+      \verb{url}
+      \verb https://worldhappiness.report/ed/2023/
+      \endverb
+    \endentry
+    \entry{kaggle_whr}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3433cb1640481b9db10963a0ce6ff013}{%
+           family={{Joebeachcapital}},
+           familyi={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{fullhash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{fullhashraw}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{bibnamehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authorbibnamehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authornamehash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authorfullhash}{3433cb1640481b9db10963a0ce6ff013}
+      \strng{authorfullhashraw}{3433cb1640481b9db10963a0ce6ff013}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Kaggle dataset}
+      \field{title}{World Happiness Report 2013--2023}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.kaggle.com/datasets/joebeachcapital/world-happiness-report-2013-2023
+      \endverb
+      \verb{url}
+      \verb https://www.kaggle.com/datasets/joebeachcapital/world-happiness-report-2013-2023
+      \endverb
+    \endentry
+    \entry{kagglehub}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8fec9765921cfa63cb331e42a924c27c}{%
+           family={{Kaggle}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{fullhash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{fullhashraw}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{bibnamehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authorbibnamehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authornamehash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authorfullhash}{8fec9765921cfa63cb331e42a924c27c}
+      \strng{authorfullhashraw}{8fec9765921cfa63cb331e42a924c27c}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://github.com/Kaggle/kagglehub}}
+      \field{title}{kagglehub: {K}aggle's {P}ython Library for Dataset Downloads}
+      \field{year}{2024}
+    \endentry
+    \entry{simpson1951}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e627c19019b0c0b0b5d9fd783d0657d0}{%
+           family={Simpson},
+           familyi={S\bibinitperiod},
+           given={Edward\bibnamedelima H.},
+           giveni={E\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{fullhash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{fullhashraw}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{bibnamehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authorbibnamehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authornamehash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authorfullhash}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \strng{authorfullhashraw}{e627c19019b0c0b0b5d9fd783d0657d0}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Royal Statistical Society: Series B (Methodological)}
+      \field{number}{2}
+      \field{title}{The Interpretation of Interaction in Contingency Tables}
+      \field{volume}{13}
+      \field{year}{1951}
+      \field{pages}{238\bibrangedash 241}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1111/j.2517-6161.1951.tb00088.x
+      \endverb
+    \endentry
+    \entry{unescap}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f14de55321cf9d8fb6639228d63b5ba2}{%
+           family={{United Nations Economic and Social Commission for Asia and the Pacific}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{fullhash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{fullhashraw}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{bibnamehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authorbibnamehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authornamehash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authorfullhash}{f14de55321cf9d8fb6639228d63b5ba2}
+      \strng{authorfullhashraw}{f14de55321cf9d8fb6639228d63b5ba2}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.unescap.org/}}
+      \field{note}{Accessed: 2025}
+      \field{title}{Countries and Areas}
+      \field{year}{2024}
+    \endentry
+    \entry{un_m49}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8b3c53c5811927144252304f12172f67}{%
+           family={{United Nations Statistics Division}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b3c53c5811927144252304f12172f67}
+      \strng{fullhash}{8b3c53c5811927144252304f12172f67}
+      \strng{fullhashraw}{8b3c53c5811927144252304f12172f67}
+      \strng{bibnamehash}{8b3c53c5811927144252304f12172f67}
+      \strng{authorbibnamehash}{8b3c53c5811927144252304f12172f67}
+      \strng{authornamehash}{8b3c53c5811927144252304f12172f67}
+      \strng{authorfullhash}{8b3c53c5811927144252304f12172f67}
+      \strng{authorfullhashraw}{8b3c53c5811927144252304f12172f67}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://unstats.un.org/unsd/methodology/m49/}}
+      \field{note}{Accessed: 2025}
+      \field{title}{Standard Country or Area Codes for Statistical Use ({M49})}
+      \field{year}{2024}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,93 @@
+% ============================================================================
+%  09_discussion.tex --- Interpretation of all results
+% ============================================================================
+
+\section{Discussion}
+\label{sec:discussion}
+
+The results reported in \cref{sec:results-descriptive,sec:results-relations,sec:results-rankings} can be read as three substantive findings, one observation about the country rankings, and one overarching methodological lesson. This section takes them in turn and then places them in the context of the published literature.
+
+\subsection{GDP--Happiness: Aggregation Attenuation}
+\label{sec:results-relations-simpson}
+
+The pooled Pearson correlation between GDP per capita and Happiness is $0.376$ (\cref{tab:correlation}), the weakest of the five pooled correlations with Happiness. The per-year Pearson correlations (\cref{tab:corr-year}) range from $0.737$ (2013) to $0.826$ (2017), and never fall below $0.764$ in any year after 2017.
+
+The gap between the pooled coefficient and the per-year range is large enough to be substantive, not cosmetic. It reflects a well-documented statistical phenomenon, known as \emph{aggregation attenuation} or \emph{Simpson's paradox} in its strongest form \parencite{simpson1951}. The mechanism is straightforward. Within a given year, the countries that are richer are systematically the countries that are happier, and the relationship is strong and stable. Across years, year-level shocks move Happiness without a corresponding move in GDP: the 2020 pandemic year, in particular, lowered Happiness for many countries whose GDP did not drop by the same proportion. The pooled coefficient aggregates both sources of variance. The within-year signal is strong; the between-year shocks are partially orthogonal to it; the pooled coefficient therefore reflects the mixture and sits below either component.
+
+Following \textcite{bland1995}, we treat the per-year coefficient as the primary evidence and the pooled coefficient as a descriptive contrast. The per-year trajectory answers the substantive question ``does GDP track Happiness?''; the pooled coefficient answers a different question, ``does GDP track Happiness once 11 years of year-level shocks are mixed in?'', which is not the question this report asks.
+
+\Cref{fig:gdp-happiness-by-year} (\cref{sec:relations-by-year}) shows the underlying scatterplots. Each panel is internally linear; the between-panel shifts are what dilutes the pooled coefficient.
+
+The aggregation attenuation is not exclusive to GDP per capita, but its magnitude varies widely across indicators. Four of the five show the pattern with different intensities: Social Support moves from a pooled $0.625$ to a per-year range of $0.724$--$0.835$ (a gap of $+0.10$ to $+0.21$); Freedom from $0.499$ to $0.550$--$0.663$ ($+0.05$ to $+0.16$); Life Expectancy from $0.690$ to $0.723$--$0.791$ ($+0.03$ to $+0.10$). Life Expectancy, the most stable of the six across years (per-year range of $0.068$), is the one that attenuates least; GDP per capita, as discussed above, is the extreme case.
+
+Corruption is the exception: its pooled coefficient ($0.424$) falls \emph{inside} the per-year range ($0.397$--$0.472$) rather than below it. The aggregation attenuation does not apply. This suggests that Corruption behaves differently from the other five indicators even before regional disaggregation, which is the subject of the next subsection.
+
+\subsection{Corruption: A Regionally Inverted Relationship}
+\label{sec:discussion-corruption}
+
+The Corruption row of \cref{tab:corr-subregion} shows the largest sign change across the four eligible subregions. Life Expectancy also crosses zero, but both of its negative values are within $0.04$ of zero and are treated as no relationship. For Corruption, the coefficients are $+0.820$ for Western Europe, $+0.121$ for Latin America, $-0.031$ for Central and Eastern Europe, and $-0.246$ for Sub-Saharan Africa. In Western Europe, higher Corruption values (i.e., less perceived corruption) are strongly associated with higher Happiness. In Sub-Saharan Africa, the association is \emph{negative}: countries perceived as less corrupt are, within the subregion, not systematically happier, and the correlation is moderate in magnitude. The continent-level version of the same pattern (\cref{tab:corr-region}) shows Europe ($+0.670$) and Asia ($+0.508$) strongly positive, the Americas ($+0.358$) moderately positive, and Africa ($-0.185$) negative.
+
+This is not a statistical artefact; it is a real regional heterogeneity. Its most plausible interpretation is that the Corruption indicator captures different \emph{social objects} in different institutional contexts. In high-institutional-trust settings such as Western Europe, ``low perceived corruption'' indexes effective governance, which in turn is tightly coupled to the material and social conditions that drive Happiness. In low-institutional-trust settings such as Sub-Saharan Africa, ``low perceived corruption'' may index a different bundle of country characteristics: countries that are more formally institutionalised may be less effective at delivering the informal social support that drives Happiness in that region, producing a negative partial association.
+
+Whatever the mechanism, the result establishes an important methodological point: the pooled Pearson coefficient for Corruption ($0.424$, \cref{tab:correlation}) conceals more than it reveals. It averages a strong positive coefficient in Western Europe ($+0.820$), a weak positive coefficient in Latin America ($+0.121$), a near-zero coefficient in Central and Eastern Europe ($-0.031$), and a moderate negative coefficient in Sub-Saharan Africa ($-0.246$). A reader who saw only the pooled coefficient would conclude that less corruption is associated with more happiness everywhere; the subregion-level decomposition shows that this is true only in Western Europe, with the association ranging from weak positive (Latin America) to essentially zero (Central and Eastern Europe) to moderate negative (Sub-Saharan Africa).
+
+The mean/median decomposition in \cref{tab:region-agg} confirms the same point at the continental scale. All four continents have a mean Corruption above their median, but the gap between them varies widely: $0.030$ in Africa, $0.034$ in the Americas, $0.065$ in Asia, and $0.106$ in Europe. Europe's gap is the most pronounced because its median Corruption ($0.179$) sits closer to the African and American medians ($0.169$, $0.178$) than to its own mean ($0.285$), reflecting a continent that mixes the high-Corruption Western European countries with the low-Corruption Central and Eastern European countries: the mean is pulled up by the Western European block, while the median sits in the Central and Eastern European bulk. Asia's intermediate gap ($0.065$) sits atop the highest mean of the four continents ($0.294$), and its sample contains countries as different as Singapore, Japan, Taiwan, Hong Kong, Israel, and the Gulf states alongside India, Indonesia, Bangladesh, and Pakistan. In every case, the continental mean describes a position between two groups, not the center of a single distribution.
+
+\subsection{Social Support: The Growing Correlate}
+\label{sec:discussion-social-support}
+
+Of the five indicators, Social Support shows the most distinctive \emph{temporal} pattern in its correlation with Happiness. Reading the Social Support row of \cref{tab:corr-year} from left to right, the correlation stays within the $0.72$--$0.78$ band from 2013 through 2022 and jumps to $0.835$ in 2023, with three small downward steps inside the band: $0.760 \to 0.751$ in 2018, $0.778 \to 0.768$ in 2020, and $0.768 \to 0.761$ in 2021. The trajectory is not monotone, but the overall direction is clearly upward: the 2013 value ($0.724$) and the 2023 value ($0.835$) are the minimum and the maximum of the eleven-year sequence, and the net change over the period ($+0.111$) is the largest of the five indicators.
+
+The other four indicators do not show this pattern. GDP per capita's per-year correlation is essentially flat; Life Expectancy's is flat; Freedom's rises modestly from $0.556$ to $0.663$, but its year-to-year swings are of the same magnitude as its net gain, so the trend is not visually distinguishable from noise; Corruption's is flat. Social Support is the only indicator whose correlation with Happiness has a sustained upward trend across the decade: the three small reversals (2018, 2020, 2021) are each $\leq 0.010$ and are followed by upward steps that more than recover the loss, so the trend survives the reversals.
+
+The contrast between Social Support and the other four is the key observation of this subsection. The association between Social Support and Happiness grew by roughly $0.11$ over the decade, while the associations between each of the other four indicators and Happiness stayed within a much narrower band from their starting values. The four flat trends are not perfectly flat either, but their swings go in both directions and largely cancel out, leaving no net movement of comparable size. Social Support's swings do not cancel out: the three downward steps are each $\leq 0.010$ and are followed by upward steps that more than recover the loss, so the trend survives the reversals.
+
+This makes Social Support a candidate for the most dynamic correlate in the panel. The descriptive evidence does not establish \emph{why} the correlation increased --- whether because the countries that were already social-support-rich became even more so, because the countries that gained the most in Happiness were social-support-rich, or because the meaning of the survey item shifted over the period. What it does establish is that the strength of the association grew over a decade, while the strengths of the other four associations did not. A plausible hypothesis is a post-COVID revaluation of social networks, but the panel data cannot isolate this from compositional changes.
+
+\subsection{Country Rankings: What They Show}
+\label{sec:discussion-rankings}
+
+The country rankings reported in \cref{sec:results-rankings} carry three observations that are visible only when the rankings are read together.
+
+\paragraph{The top-bottom asymmetry.} The top 20 is dominated by Western Europe (thirteen of the twenty countries); the bottom 20 is dominated by Sub-Saharan Africa (sixteen of the twenty). Europe contributes thirteen to the top and none to the bottom; Sub-Saharan Africa contributes sixteen to the bottom and none to the top. The remaining three continents appear only at the margins: Asia contributes four to the top 20 (Israel, the UAE, Australia and New Zealand under the UNESCAP convention) and three to the bottom 20 (Yemen, Syria and Afghanistan), and the Americas contribute three to the top 20 (Canada, Costa Rica and the United States) and one to the bottom 20 (Haiti). The concentration is consistent with the subregion-level aggregates of \cref{tab:region-agg}, where Sub-Saharan Africa's mean Happiness ($0.419$) is far below the global mean ($0.598$).
+
+\paragraph{Within-subregion dispersion.} The gap between top-3 and bottom-3 is largest within Middle East ($0.487$), Western Europe ($0.344$), and Sub-Saharan Africa ($0.319$), and smallest within Central and Eastern Europe ($0.289$), Southeast Asia ($0.270$), and South Asia ($0.194$); Latin America and Caribbean sits in the middle ($0.308$). The Middle East's gap is driven by the extremes: Israel, the UAE and Qatar at the top ($\geq 0.774$) against Lebanon, Yemen and Syria at the bottom ($\leq 0.453$). Western Europe's gap is narrower but still second: its bottom-3 (North Cyprus, Portugal, Greece, all between $0.593$ and $0.632$) sits far below its top-3 (all above $0.946$). The smallest gaps belong to subregions whose within-subregion distributions are compressed at both ends, not to subregions with low aggregate means: South Asia spans only $0.194$ from top-3 to bottom-3 because even its leading countries (Pakistan, Bhutan, Nepal) cluster in the $0.50$--$0.55$ band, and Southeast Asia spans $0.270$ because neither its top (Singapore, Thailand, Malaysia) nor its bottom (Laos, Myanmar, Cambodia) reaches the extremes seen in the Middle East or Western Europe. Within-subregion dispersion is therefore not a simple function of the subregion's mean Happiness, and the continent-level means discussed below compress this heterogeneity by construction.
+
+\paragraph{The composition of continental aggregates.} The fact that the Americas rank first on mean Happiness (\cref{tab:region-rank}) while Europe contains all five of the global top-5 countries is not a paradox: it is a compositional effect. Europe's sample mixes Western Europe (the highest-Happiness subregion in the panel) with Central and Eastern Europe, whose long tail of post-communist and post-soviet countries pulls the continental mean down. The European bottom is dominated by post-Soviet countries (Georgia, Ukraine, Armenia) and by post-communist but non-Soviet ones (Albania and Bulgaria), which is consistent with the CEE assignment of the former Soviet states (\cref{sec:methodology-taxonomy}). The American sample, by contrast, mixes North America (Canada, US) with a Latin American distribution that is comparatively compressed, producing a higher mean and a lower standard deviation than Europe's. The implication is that continent-level means should be read as \emph{compositional summaries}, not as indicators of typical country-level happiness: a continent with a few very-high countries and a long low tail (Europe) will rank below a continent with a more uniform distribution of moderately-high countries (the Americas), even though the top of the European distribution is higher than the top of the American one.
+
+\subsection{Methodological Implications}
+\label{sec:discussion-methodological}
+
+The findings share a common methodological lesson: \emph{the aggregation level determines the answer}. The pooled coefficient is not the same as the per-year coefficient, not the same as the per-continent coefficient, not the same as the per-subregion coefficient. In several cases, the aggregation level changes the sign of the relationship (Corruption), the apparent strength of the relationship (GDP per capita), or the temporal trend (Social Support).
+
+This is not a defect of the analysis; it is the substance. It means that any single-number summary of a relationship across an 11-year, 158-country panel should be treated with suspicion, and that a report that reports only pooled coefficients would substantially misrepresent the underlying structure. \Cref{tab:corr-year,tab:corr-region,tab:corr-subregion} are the heart of the empirical section of this report, precisely because they decompose the pooled correlations and reveal where they conceal heterogeneity.
+
+\subsection{Comparison with the Literature}
+\label{sec:discussion-literature}
+
+The findings are consistent with the published WHR methodology. \textcite{helliwell2023} report GDP per capita, social support, healthy life expectancy, freedom, generosity, and perceptions of corruption as the six explanatory factors of the Happiness score. The relative ranking of the six factors in \cref{tab:correlation} is similar to the ranking reported by the WHR: social support and life expectancy are the strongest correlates, GDP per capita is not the strongest despite its intuitive importance, and perceptions of corruption is the weakest. This report's contribution is not to establish these relationships (the WHR already does) but to \emph{decompose} them across aggregation levels and to document where the decomposition alters the substantive conclusion.
+
+The aggregation attenuation finding for GDP per capita has been known in the statistics literature at least since \textcite{simpson1951}, and its application to repeated-measures data has been discussed by \textcite{bland1995} and successors. The Corruption regional inversion, by contrast, is not, to our knowledge, a standard finding in the published WHR literature. Whether it is a genuine regional phenomenon or an artefact of the Corruption indicator's within-year normalization (\cref{sec:data-cleaning-corruption}) is a question this report does not resolve; it is a candidate for further investigation.
+
+\subsection{Scope of the Report}
+\label{sec:discussion-scope}
+
+The report \emph{does} claim:
+\begin{itemize}
+	\item that five indicators --- GDP per capita, Life Expectancy, Freedom, Social Support, and Corruption --- are each correlated with Happiness at the panel, continent, and subregion levels;
+	\item that these correlations are not uniform across aggregation levels, and that the non-uniformity is substantive;
+	\item that Social Support is the only indicator whose correlation with Happiness shows a clear temporal trend over the 2013--2023 period;
+	\item that the top of the global Happiness distribution is Western-European dominated and the bottom is Sub-Saharan-African dominated;
+	\item that within-subregion dispersion is large enough that continent-level means should be read with caution.
+\end{itemize}
+
+The report \emph{does not} claim:
+\begin{itemize}
+	\item that any indicator causes Happiness;
+	\item that the correlations are stable outside the 2013--2023 period;
+	\item that the relationships estimated here would survive conditioning on the other five indicators;
+	\item that the Corruption indicator measures the same thing in all regions;
+	\item that the regional taxonomy is the unique reasonable choice for these data.
+\end{itemize}
+
+The gap between these two lists is the scope of what remains to be done, taken up in \cref{sec:conclusion}.

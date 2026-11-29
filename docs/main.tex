@@ -35,6 +35,7 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{array}
+\usepackage{longtable}
 \usepackage{subcaption}
 \graphicspath{{figures/}{images/}}
 
@@ -56,7 +57,7 @@
 \newcommand{\reportTitle}{World Happiness Report (2013--2023): A Descriptive Analysis with a Revised Regional Taxonomy}
 \newcommand{\reportSubtitle}{What factors correlate with reported happiness across countries and regions?}
 \newcommand{\reportAuthor}{Rub\'en Arellano}
-\newcommand{\reportDate}{2025}
+\newcommand{\reportDate}{2026}
 \newcommand{\reportRepo}{\url{https://github.com/RAAP276/World-Happiness-Analysis}}
 
 % --- Center all floats (tables and figures) by default --------------------
@@ -75,22 +76,22 @@
 	
 	\input{sections/00_title}
 	
-	%\input{sections/01_abstract}
+	\input{sections/01_abstract}
 	
 	\clearpage
 	\tableofcontents
 	\clearpage
 	
-	%\input{sections/02_introduction}
+	\input{sections/02_introduction}
 	\input{sections/03_data_acquisition}
 	\input{sections/04_data_cleaning}
 	\input{sections/05_methodology}
 	\input{sections/06_results_descriptive}
 	\input{sections/07_results_relations}
-	%\input{sections/08_results_rankings}
-	%\input{sections/09_discussion}
+	\input{sections/08_results_rankings}
+	\input{sections/09_discussion}
 	%\input{sections/10_conclusion}
-	%\input{sections/11_reproducibility}
+	\input{sections/11_reproducibility}
 	
 	\clearpage
 	\printbibliography

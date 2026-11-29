@@ -1,0 +1,56 @@
+% ============================================================================
+%  08_results_rankings.tex --- Top/bottom countries at three levels
+%
+%  CL-05: pure figures. No interpretation.
+%  Counts: global 20+20, subregion 3+3, continent 5+5.
+%  Tables top_bottom_by_subregion and top_bottom_by_continent use longtable.
+% ============================================================================
+
+\section{World Happiness Rankings}
+\label{sec:results-rankings}
+
+This section reports the top and bottom countries by mean Happiness at three aggregation levels: globally, per subregion, and per continent. All rankings use the mean of the MinMax-scaled Happiness across the eleven years, so every country contributes one observation per year to its mean. The subregion and continent tables order their blocks by the block's own mean Happiness, so the tables read as a ranking of rankings.
+
+\paragraph{Global.}
+\label{sec:rankings-global}
+\Cref{tab:top-bottom-global} reports the global top-20 and bottom-20 countries by mean Happiness.
+
+\input{tables/top_bottom_global.tex}
+
+The top 20 comprises thirteen Western European countries (Finland, Denmark, Switzerland, Iceland, Norway, Netherlands, Sweden, Austria, Luxembourg, Ireland, United Kingdom, Germany, Belgium), plus Canada, New Zealand, Australia, Israel, Costa Rica, the United States, and the United Arab Emirates. The five highest values are Finland ($0.962$), Denmark ($0.958$), Switzerland ($0.946$), Iceland ($0.943$), and Norway ($0.943$).
+
+The bottom 20 comprises sixteen Sub-Saharan African countries (Liberia, Sierra Leone, Benin, Chad, Lesotho, Comoros, Madagascar, Zimbabwe, Malawi, Botswana, Togo, Tanzania, Rwanda, Burundi, Central African Republic, South Sudan), plus Yemen and Syria (Middle East), Afghanistan (South Asia), and Haiti (Latin America and Caribbean). The five lowest values are Afghanistan ($0.218$), South Sudan ($0.236$), Central African Republic ($0.245$), Burundi ($0.246$), and Syria ($0.258$).
+
+\paragraph{By subregion.}
+\label{sec:rankings-subregion}
+\Cref{tab:top-bottom-sub} reports the top-3 and bottom-3 countries for each of the seven subregions with at least seven countries. The 42 rows are ordered globally by mean Happiness, and the \texttt{Subregion rank} column preserves each country's position within its own subregion. As with \cref{tab:top-bottom-cont}, the dual ordering makes cross-subregion extremes directly comparable in a single column while keeping the within-subregion reference visible.
+
+\input{tables/top_bottom_by_subregion.tex}
+
+South Asia has exactly seven countries after cleaning (Maldives was dropped as a ghost country; see \cref{sec:data-cleaning-missing}). With seven countries and a $3+3$ split, the median country (Bangladesh, mean Happiness $0.4756$, rank 4 of 7) is not shown in either half. The seven South Asian countries, in descending order of mean Happiness, are: Pakistan, Bhutan, Nepal, Bangladesh, Sri Lanka, India, Afghanistan.
+
+\paragraph{By continent.}
+\label{sec:rankings-continent}
+\Cref{tab:top-bottom-cont} reports the top-5 and bottom-5 countries for each continent. The 40 rows are ordered globally by mean Happiness, and the \texttt{Continent rank} column preserves each country's position within its own continent. The dual ordering is deliberate: the global sort makes cross-continental extremes directly comparable in a single column, while the continent rank keeps the within-continent reference visible. Both frames are available in the same table without re-sorting, which supports future reports that may need to present the same data under either frame.
+
+\input{tables/top_bottom_by_continent.tex}
+
+\textbf{Americas.} Top-5: Canada ($0.905$), Costa Rica ($0.867$), United States ($0.858$), Mexico ($0.800$), Brazil ($0.786$). Bottom-5: Paraguay ($0.641$), Venezuela ($0.627$), Honduras ($0.604$), Dominican Republic ($0.577$), Haiti ($0.347$).
+
+\textbf{Europe.} Top-5: Finland ($0.962$), Denmark ($0.958$), Switzerland ($0.946$), Iceland ($0.943$), Norway ($0.943$). Bottom-5: Albania ($0.523$), Bulgaria ($0.485$), Armenia ($0.469$), Ukraine ($0.465$), Georgia ($0.446$).
+
+\textbf{Asia.} Top-5: New Zealand ($0.904$), Australia ($0.901$), Israel ($0.896$), United Arab Emirates ($0.820$), Singapore ($0.780$). Bottom-5: Cambodia ($0.415$), India ($0.390$), Yemen ($0.318$), Syria ($0.258$), Afghanistan ($0.218$). New Zealand and Australia appear in Asia under the UNESCAP ``Asia-Pacific'' convention (\cref{sec:methodology-taxonomy}).
+
+\textbf{Africa.} Top-5: Mauritius ($0.656$), Libya ($0.610$), Algeria ($0.595$), Morocco ($0.535$), Nigeria ($0.527$). Bottom-5: Tanzania ($0.288$), Rwanda ($0.266$), Burundi ($0.246$), Central African Republic ($0.245$), South Sudan ($0.236$).
+
+\paragraph{Subregions below the detail threshold.}
+\label{sec:rankings-prose}
+Four subregions have fewer than seven countries and therefore do not receive a top-3 / bottom-3 table. Their full country lists, in descending order of mean Happiness, are:
+
+\textbf{East Asia ($n=6$).} Taiwan ($0.761$); Japan ($0.688$); South Korea ($0.683$); Hong Kong ($0.601$); China ($0.571$); Mongolia ($0.564$).
+
+\textbf{North Africa ($n=5$).} Libya ($0.610$); Algeria ($0.595$); Morocco ($0.535$); Tunisia ($0.468$); Egypt ($0.408$).
+
+\textbf{North America ($n=2$).} Canada ($0.905$); United States ($0.858$).
+
+\textbf{Australia and New Zealand ($n=2$).} New Zealand ($0.904$); Australia ($0.901$).

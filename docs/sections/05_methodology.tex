@@ -47,11 +47,11 @@ A handful of countries absent from the 2015 source-of-truth file received manual
 Two thresholds control which subregions receive which kind of analysis. Both are applied on the \emph{post-cleaning} counts.
 
 \begin{itemize}
-	\item \textbf{Detailed subregion analysis} (\texttt{MIN\_COUNTRIES\_SUBREGION} = 7). Subregions with at least seven countries receive a top-4 and bottom-4 table of countries ranked by mean Happiness. Seven subregions qualify: \emph{Sub-Saharan\ Africa} (41), \emph{Central\ and\ Eastern\ Europe} (30), \emph{Latin\ America\ and\ Caribbean} (22), \emph{Western\ Europe} (21), \emph{Middle\ East} (13), \emph{Southeast\ Asia} (9), \emph{South\ Asia} (7). The four remaining subregions: \emph{East\ Asia} (6), \emph{North\ Africa} (5), \emph{North\ America} (2), \emph{Australia\ and\ New\ Zealand} (2); are reported in paragraph form, with every country listed in descending order of mean Happiness.
+	\item \textbf{Detailed subregion analysis} (\texttt{MIN\_COUNTRIES\_SUBREGION} = 7). Subregions with at least seven countries receive a top-3 and bottom-3 table of countries ranked by mean Happiness. Seven subregions qualify: \emph{Sub-Saharan Africa} (41), \emph{Central and Eastern Europe} (30), \emph{Latin America and Caribbean} (22), \emph{Western Europe} (21), \emph{Middle East} (13), \emph{Southeast Asia} (9), \emph{South Asia} (7). The four remaining subregions: \emph{East Asia} (6), \emph{North Africa} (5), \emph{North America} (2), \emph{Australia and New Zealand} (2), are reported in paragraph form, with every country listed in descending order of mean Happiness.
 	\item \textbf{Subregion correlation analysis} (\texttt{MIN\_COUNTRIES\_CORRELATION} = 15). Subregions with at least fifteen countries receive a within-subregion Pearson correlation matrix. Four qualify: \emph{Sub-Saharan\ Africa} (41), \emph{Central\ and\ Eastern\ Europe} (30), \emph{Latin\ America\ and\ Caribbean} (22), \emph{Western\ Europe} (21). Smaller subregions are excluded because Pearson \(r\) is unstable at small \(n\): a single outlier can move \(r\) by $\pm 0.2$.
 \end{itemize}
 
-\emph{South Asia} sits exactly at the detail threshold of seven countries; its top-4 and bottom-4 therefore overlap by one country (\emph{Bangladesh}). This overlap is reported explicitly in \cref{sec:results-rankings}.
+\emph{South Asia} sits exactly at the detail threshold of seven countries; with a $3+3$ split the median country (Bangladesh) falls in neither half, which is reported explicitly in \cref{sec:results-rankings}.
 
 \subsection{Normalization Strategy}
 \label{sec:methodology-normalization}
