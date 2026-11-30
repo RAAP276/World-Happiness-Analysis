@@ -71,7 +71,7 @@ After concatenation and sorting by country and year, missing values are handled 
 \]
 Gaps of up to three consecutive years within a country are filled linearly; gaps longer than three years remain NaN. The cap is deliberate: a long gap is not a missing value to be interpolated away, it is a missing value that should trigger a drop.
 
-\paragraph{Column diagnostic.} \Cref{tab:core-cols} reports the columns that still contain NaN after interpolation, together with the count and percentage of missing rows. Five columns exceed 10\% missing: \texttt{Donation}, \texttt{Positive\ Affect}, \texttt{Negative\ Affect}, and \texttt{Happiness\ (Yesterday)} (all at 63.18\%), plus \texttt{Ladder\ score\ in\ Dystopia} and \texttt{Logged\ GDP\ per\ capita} (both at 37.61\%). These are excluded from the core set. The remaining eleven columns each have fewer than 1\% NaN and constitute the \texttt{CORE\_COLS} used downstream.
+\paragraph{Column diagnostic.} \Cref{tab:core-cols} reports the columns that still contain NaN after interpolation, together with the count and percentage of missing rows. Six columns exceed 10\% missing: \texttt{Donation}, \texttt{Positive\ Affect}, \texttt{Negative\ Affect}, and \texttt{Happiness\ (Yesterday)} (all at 63.18\%), plus \texttt{Ladder\ score\ in\ Dystopia} and \texttt{Logged\ GDP\ per\ capita} (both at 37.61\%). These are excluded from the core set. The remaining eleven columns each have fewer than 1\% NaN and constitute the \texttt{CORE\_COLS} used downstream.
 
 \input{tables/core_cols.tex}
 
@@ -79,7 +79,7 @@ Gaps of up to three consecutive years within a country are filled linearly; gaps
 
 \paragraph{Residual drop (Rule~2).} A country is dropped if it still has at least four NaN in \emph{any} core column after interpolation. One country meets this criterion: \emph{Somalia}, whose \texttt{Standard\ error} column has a gap exceeding the three-year interpolation cap.
 
-After both drops, five residual NaN remain across \texttt{Upper\ Confidence\ Interval} (1), \texttt{Lower\ Confidence\ Interval} (1), and \texttt{Standard\ error} (5). They are imputed with the \emph{country mean} of the same column, preserving within-country level, with a global mean as a defensive fallback. In the current run, the country-mean imputation covers all of them; the global fallback is never triggered.
+After both drops, seven residual NaN remain across \texttt{Upper\ Confidence\ Interval} (1), \texttt{Lower\ Confidence\ Interval} (1), and \texttt{Standard\ error} (5). They are imputed with the \emph{country mean} of the same column, preserving within-country level, with a global mean as a defensive fallback. In the current run, the country-mean imputation covers all of them; the global fallback is never triggered.
 
 \subsection{Final Panel}
 \label{sec:data-cleaning-final}
